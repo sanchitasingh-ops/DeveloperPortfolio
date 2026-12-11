@@ -1,0 +1,18 @@
+==========================================
+SYSTEM AUDIT REPORT - Fri Dec 11 16:52:45 IST 2026
+==========================================
+
+[1] Logged-in User: anush
+[2] Kernel Info: MINGW64_NT-10.0-26200 3.6.10-5a1665c8.x86_64
+
+[3] Running Processes:
+     UID     PID    PPID  TTY        STIME COMMAND
+   anush    1608    1603 pty0     16:52:45 ps -ef 
+   anush    1609    1603 pty0     16:52:45 head -n 6 
+   anush    1603    1519 pty0     16:52:44 /bin/bash ./ShellScripts/system_audit.sh 
+   anush    1519    1518 pty0     16:37:00 /usr/bin/bash --login -i 
+   anush    1518       1 ?        16:37:00 usr/bin/mintty --nodaemon -o AppID=GitForWindows.Bash -o AppLaunchCmd=C:\Program Files\Git\git-bash.exe -o AppName=Git Bash -i C:\Program Files\Git\git-bash.exe --store-taskbar-properties -- /usr/bin/bash --login -i 
+
+[4] Disk Usage Check:
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  120G   77G   44G  65% /

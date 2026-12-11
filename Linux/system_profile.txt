@@ -1,0 +1,25 @@
+=== SYSTEM PROFILE & LINUX COMMAND OUTPUTS ===
+
+1. Current User & Hostname:
+anush @ Sanchita
+
+2. OS & Kernel Information (uname -a):
+MINGW64_NT-10.0-26200 Sanchita 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+
+3. Disk Space Usage (df -h):
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  120G   77G   44G  65% /
+D:                    118G   97M  118G   1% /d
+
+4. Current Directory & File Permissions (pwd && ls -la):
+/c/Users/anush/DeveloperPortfolio
+total 28
+drwxr-xr-x 1 anush 197609   0 Dec 11 16:40 ./
+drwxr-xr-x 1 anush 197609   0 Dec 11 16:26 ../
+drwxr-xr-x 1 anush 197609   0 Dec 11 16:38 .git/
+drwxr-xr-x 1 anush 197609   0 Dec 11 00:49 API/
+drwxr-xr-x 1 anush 197609   0 Dec 11 00:49 Linux/
+drwxr-xr-x 1 anush 197609   0 Dec 11 00:49 Portfolio/
+-rw-r--r-- 1 anush 197609 927 Dec 11 16:40 README.md
+drwxr-xr-x 1 anush 197609   0 Dec 11 00:49 Screenshots/
+drwxr-xr-x 1 anush 197609   0 Dec 11 00:49 ShellScripts/
